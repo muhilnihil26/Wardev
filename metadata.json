@@ -1,0 +1,6 @@
+{
+  "name": "War.Dev",
+  "description": "Premium, AI-powered software agency platform by Warrior Developers featuring an AI project builder, automated cost estimation, booking system, secure multi-role client and admin dashboards, payment verification, and professional UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
